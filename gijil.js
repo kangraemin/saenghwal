@@ -17,7 +17,7 @@
     }
     return { lunar: l, list: out };
   };
-  if (typeof document === 'undefined') return;
+  if (typeof document === 'undefined' || !document.getElementById('gf')) return;
   function $(i) { return document.getElementById(i); }
   function draw() {
     var kind = $('cal').value; $('leapbox').hidden = kind === 's';
